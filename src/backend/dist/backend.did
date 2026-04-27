@@ -1,0 +1,18 @@
+type Product = 
+ record {
+   category: text;
+   description: text;
+   featured: bool;
+   id: nat;
+   images: vec text;
+   materials: text;
+   name: text;
+   price: float64;
+   sizes: vec text;
+ };
+service : {
+  getAllProducts: () -> (vec Product) query;
+  getFeaturedProducts: () -> (vec Product) query;
+  getProductById: (id: nat) -> (opt Product) query;
+  getProductsByCategory: (category: text) -> (vec Product) query;
+}

@@ -1,0 +1,27 @@
+{
+  "overview": "A production-ready luxury fashion e-commerce website inspired by minimalist brands like Zara. Features editorial-style imagery, clean typography, smooth animations, and a complete shopping experience from browsing to cart.",
+  "features": [
+    "Fullscreen editorial hero section",
+    "Category grid for Men, Women & Kids",
+    "Product listing with hover image swap",
+    "Product detail page with image gallery and zoom",
+    "Size selector with size guide popup",
+    "Zustand-powered shopping cart with badge",
+    "Fullscreen slide-in navigation menu",
+    "Scroll fade-in animations",
+    "Fully responsive mobile-first design",
+    "Motoko product catalog backend"
+  ],
+  "category": "e-commerce",
+  "tags": [
+    "fashion",
+    "ecommerce",
+    "luxury",
+    "minimalist",
+    "zara-style",
+    "shopping",
+    "react",
+    "tailwind"
+  ],
+  "last_updated": "2026-04-26T12:46:21.677Z"
+}

@@ -1,0 +1,23 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Product__853085059 =
+  {
+    category : Text;
+    description : Text;
+    featured : Bool;
+    id : Nat;
+    images : [Text];
+    materials : Text;
+    name : Text;
+    price : Float;
+    sizes : [Text]
+  };
+actor {
+  stable products :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Product__853085059]];
+      var elementIndex : Nat__490723111
+    }
+};
